@@ -9,7 +9,7 @@
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:description" content="Ziggy Ball (Ziggy Finn Ball) is an Australian rock climber from New South Wales: two-time Australian National Champion, competing in boulder and lead. Results, photos and bio.">
 <meta property="og:type" content="profile">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/", "mainEntity": {"@type": "Person", "@id": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/#ziggy", "name": "Ziggy Ball", "alternateName": ["Ziggy Finn Ball", "ziggyball_"], "url": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/", "description": "Ziggy Ball (Ziggy Finn Ball) is an Australian rock climber from New South Wales: two-time Australian National Champion, competing in boulder and lead. Results, photos and bio.", "image": ["https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-climber-bouldering.jpg", "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-rock-climber-nsw.jpg", "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-climbing-competition.jpg", "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-top-hold.jpg"], "nationality": {"@type": "Country", "name": "Australia"}, "knowsAbout": ["Rock climbing", "Bouldering", "Lead climbing", "Competition climbing"], "award": ["Australian National Champion 2022, Boulder", "2025 National Youth Championships, Boulder, Youth C Male, First Place"], "sameAs": ["https://www.instagram.com/ziggyball_/"]}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/", "mainEntity": {"@type": "Person", "@id": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/#ziggy", "name": "Ziggy Ball", "alternateName": ["Ziggy Finn Ball", "ziggyball_"], "url": "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/", "description": "Ziggy Ball (Ziggy Finn Ball) is an Australian rock climber from New South Wales: two-time Australian National Champion, competing in boulder and lead. Results, photos and bio.", "image": ["https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-climber-bouldering.jpg", "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-rock-climber-nsw.jpg", "https://avapalmerxx-cyber.github.io/ziggy-finn-ball-climbing-website/ziggy-ball-climbing-competition.jpg"], "nationality": {"@type": "Country", "name": "Australia"}, "knowsAbout": ["Rock climbing", "Bouldering", "Lead climbing", "Competition climbing"], "award": ["Australian National Champion 2022, Boulder", "2025 National Youth Championships, Boulder, Youth C Male, First Place"], "sameAs": ["https://www.instagram.com/ziggyball_/"]}}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#101214);--ink:light-dark(#111315,#f3f4f5);--mute:light-dark(#5c6268,#a4abb2);--line:light-dark(#dcdfe2,#2c3034);--blue:light-dark(#0567bd,#55b0fa)}
@@ -29,9 +29,11 @@ section{padding-block:clamp(56px,8vw,112px)}
 .s{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 5vw}
 .s+.s,.rule{border-top:1px solid var(--line)}
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 6vw;align-items:center;padding-top:0}.about figure{overflow:hidden;aspect-ratio:4/5}.about div{display:grid;gap:22px}
-.send{padding:0}.send>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:hidden}.send img{object-position:62% 40%}.cap{padding-block:12px clamp(56px,8vw,112px);font-size:15px;max-width:none}
-.mo .send{height:260vh}.mo .send>div{display:block;position:sticky;top:0;height:100vh}.mo .send img{position:absolute;inset:0;transform-origin:66% 42%;will-change:transform,opacity}
-.mo .hero figure{overflow:hidden}.mo .hero img,.mo .about img{will-change:transform}.champ{overflow:hidden}
+.send{padding:0}.send img{height:min(115vw,820px);object-position:62% 45%}.cap{padding-block:12px clamp(56px,8vw,112px);font-size:15px;max-width:none}
+.champ{overflow:hidden}
+.mo .champ :is(h2,p,b),.mo .wins li{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.mo .champ:not(.in) :is(h2,p,b:first-child){transform:translateX(-60px)}.mo .champ:not(.in) b:last-child{transform:translateX(60px)}
+.mo .wins:not(.in) li{transform:translateY(40px)}.mo .wins li:nth-child(even){transition-delay:.08s}
 table{width:100%;border-collapse:collapse}th{text-align:left;font-weight:500;color:var(--mute);font-size:15px}
 td,th{padding:13px 12px 13px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}
 td:last-child,th:last-child{text-align:right;padding-right:0}
@@ -55,10 +57,11 @@ footer{padding-block:32px 48px;font-size:14px;color:var(--mute);display:grid;gap
 <section class="g champ" id="titles"><h2>Australian National Champion</h2><p>Boulder</p><div><b>2022<small>1st, Boulder</small></b><b>2025<small>1st, Boulder, Youth C Male<br>National Youth Championships</small></b></div></section>
 <section class="g" id="wins"><h2>Seven NSW state championship wins</h2><ul class="wins" id="w"></ul></section>
 <section class="g about" id="about"><figure><img src="ziggy-ball-rock-climber-nsw.jpg" alt="Ziggy Ball climbing for NSW, holding a large blue hold with both hands"></figure><div><h2>Who is Ziggy Ball?</h2><p class="big">Ziggy Ball, full name Ziggy Finn Ball, is a 15-year-old Australian rock climber from New South Wales who competes in boulder and lead.</p><p>Ziggy is a two-time Australian National Champion in boulder, in 2022 and 2025, and has won seven NSW State Championship titles since 2020: four in boulder and three in lead. The 2025 national title was 1st place in Youth C Male boulder at the National Youth Championships. Ziggy also placed 2nd in the 2023 national boulder rankings for Youth C Male.</p><p>Ziggy has competed for NSW at the National Youth Championships, has trained with many well-known climbers, and is supported by Pulse Climbing and VigourClimb.</p></div></section>
-<section class="send" id="photos" aria-label="Photos"><div><img src="ziggy-ball-climbing-competition.jpg" alt="Ziggy Ball balancing with one hand on a high hold at the National Youth Championships"><img src="ziggy-ball-top-hold.jpg" alt="Ziggy Ball holding the final hold with both hands and looking back over one shoulder"></div></section>
+<section class="send" id="photos" aria-label="Photos"><div><img src="ziggy-ball-climbing-competition.jpg" alt="Ziggy Ball balancing with one hand on a high hold at the National Youth Championships"></div></section>
 <p class="g m cap">Competing for NSW at the National Youth Championships. Photos: Rick Photon</p>
 <section class="g s rule" id="results"><h2>Other results</h2><div><table><thead><tr><th>Year</th><th>Discipline</th><th>Event</th><th>Place</th></tr></thead><tbody id="rows"></tbody></table></div></section>
 <section class="g s"><h2>Biggest audience</h2><p class="big">About 16,500 people: 1,500 in person and 15,000 online.</p></section>
+<section class="g s" id="news"><h2>In the news</h2><div><p class="big">Ziggy won the male division of an invitation-only competition simulation at Pulse Climbing Maitland, which brought together 27 competitors across two divisions.</p><p style="margin-top:18px"><a href="https://www.maitlandmercury.com.au/story/8116545/promising-young-rock-climbers-excel-at-class-1-competition-simulation/">Read the story in the Maitland Mercury</a></p></div></section>
 <section class="g s" id="partners"><h2>Partners</h2><ul class="p big"><li>Pulse Climbing Newcastle</li><li>VigourClimb</li></ul></section>
 <section class="g s" id="contact"><h2>Contact</h2><p class="big">For sponsorship, events and media, message <a href="https://www.instagram.com/ziggyball_/">@ziggyball_ on Instagram</a>.</p></section>
 </main>
@@ -69,17 +72,9 @@ const W=[[2025,'Boulder'],[2024,'Lead, Youth C'],[2023,'Lead'],[2022,'Boulder'],
 const R=[[2024,'Boulder','','3rd'],[2024,'Boulder',B,'8th'],[2023,'Boulder','','2nd'],[2023,'Boulder',B,'2nd'],[2021,'Lead','','2nd'],['','Speed','','2nd']];
 el('w').innerHTML=W.map(([y,d])=>`<li><b>${y}</b><strong>1st</strong><span>${d}</span></li>`).join('');
 el('rows').innerHTML=R.map(r=>`<tr>${r.map(c=>`<td>${c||'–'}</td>`).join('')}</tr>`).join('');
-// Scroll motion: everything is readable without it, and it is off for reduced motion.
-const q=matchMedia('(prefers-reduced-motion: reduce)'),$=s=>document.querySelector(s),c=v=>Math.max(0,Math.min(1,v)),ease=v=>1-(1-v)**3;
-const hero=$('.hero img'),ab=$('.about img'),champ=$('.champ'),title=$('.champ h2'),sub=$('.champ p'),yr=[...document.querySelectorAll('.champ b')],wins=[...document.querySelectorAll('.wins li')],send=$('.send'),im=[...document.querySelectorAll('.send img')];
-let tick=0;
-const draw=()=>{tick=0;if(q.matches)return;
-const v=innerHeight,into=(e,d)=>c((v-e.getBoundingClientRect().top)/(v*d)),all=[into(champ,.9),into(ab.parentNode,1.8)],g=wins.map(e=>c((v-e.parentNode.getBoundingClientRect().top)/(v*.6))),s=send.getBoundingClientRect(),t=c(-s.top/(s.height-v)),w=innerWidth;
-hero.style.transform=`translateY(${c(scrollY/v)*7}%) scale(${1+c(scrollY/v)*.14})`;
-const k=1-ease(all[0]);title.style.transform=sub.style.transform=`translateX(${-k*w*.25}px)`;yr[0].style.transform=`translateX(${-k*w*.45}px)`;yr[1].style.transform=`translateX(${k*w*.45}px)`;
-wins.forEach((e,i)=>{e.style.transform=`translateY(${(1-ease(c(g[i]*1.6-i*.09)))*110}px)`});
-ab.style.transform=`scale(1.16) translateY(${(all[1]-.5)*12}%)`;
-im.forEach(e=>e.style.transform=`scale(${1+t*.35})`);im[1].style.opacity=c((t-.42)/.12)};
-const ask=()=>{tick||(tick=requestAnimationFrame(draw))},set=()=>{document.documentElement.classList.toggle('mo',!q.matches);if(q.matches)[hero,ab,title,sub,...yr,...wins,...im].forEach(e=>e.removeAttribute('style'));else draw()};
-addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);q.addEventListener('change',set);set();
+// Motion: each piece plays once as it comes into view. Off for reduced motion.
+const q=matchMedia('(prefers-reduced-motion: reduce)'),$=s=>document.querySelector(s);
+const set=()=>document.documentElement.classList.toggle('mo',!q.matches);q.addEventListener('change',set);set();
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.15});
+seen.observe($('.champ'));seen.observe($('.wins'));
 }</script></body></html>
